@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Android界面组件实验"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btn_experiment1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验1: ListView + SimpleAdapter"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btn_experiment2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验2: 自定义AlertDialog"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btn_experiment3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验3: XML菜单"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btn_experiment4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验4: ActionMode上下文菜单"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btn_experiment5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="实验5: RecyclerView列表" />
+
+</LinearLayout>
